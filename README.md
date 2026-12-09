@@ -71,11 +71,11 @@ I help maintain [**opencode-mem**](https://github.com/tickernelz/opencode-mem) a
 
 <div align="center">
 
-| **58** | **30** | **159** |
+| **64** | **32** | **169** |
 | :---: | :---: | :---: |
 | merged PRs in external repos | external repositories | merged PRs overall |
 
-<sub>Verified November 9, 2026 · <a href="./CONTRIBUTIONS.md">Browse the contribution record →</a></sub>
+<sub>Verified December 9, 2026 · <a href="./CONTRIBUTIONS.md">Browse the contribution record →</a></sub>
 
 </div>
 
@@ -98,28 +98,30 @@ I help maintain [**opencode-mem**](https://github.com/tickernelz/opencode-mem) a
 
 <br />
 
-- [bq40z50 #100](https://github.com/OpenDevicePartnership/bq40z50/pull/100): rename bit 25 of PF_ALERT/MAC_PF_ALERT from OPNC to OPNCELL
-- [py-simple-wrap #634](https://github.com/sara-czasak/py-simple-wrap/pull/634): add the Type Hints Template to the Contributor Hub
-- [snowopslabs #149](https://github.com/sagar2395/snowopslabs/pull/149): document shell tab-completion in the CLI reference and README
-- [bq40z50 #102](https://github.com/OpenDevicePartnership/bq40z50/pull/102): clarify PartialDataFlashWrite committed-byte reporting
-- [aragonite #792](https://github.com/voithos-labs/aragonite/pull/792): pin the plugin-guide opener priority table to OPENER_PRIORITIES
-- [reticle #1878](https://github.com/reticlehq/reticle/pull/1878): document scrolling by fraction with an example
-- [reticle #1877](https://github.com/reticlehq/reticle/pull/1877): document driving with Playwright while Reticle is embedded
 - [wemux #102](https://github.com/wemux-ai/wemux/pull/102): add an en/zh i18n key parity check
-- [Axl #433](https://github.com/Observal/Axl/pull/433): highlight Containerfile, Dockerfile.* and shell dotfiles in the TUI
-- [Axl #432](https://github.com/Observal/Axl/pull/432): define THINKING_LEVELS in one place
-- [Axl #431](https://github.com/Observal/Axl/pull/431): document Vim mode keys in the README
-- [rtk #4330](https://github.com/rtk-ai/rtk/pull/4330): pick a stable example command per discover bucket
+- [vitepress-carbon #371](https://github.com/brenoepics/vitepress-carbon/pull/371): bump `execa` to `^10.2.1` in CLI
+- [vitepress-carbon #370](https://github.com/brenoepics/vitepress-carbon/pull/370): add styles for footnotes and task lists
+- [vitepress-carbon #368](https://github.com/brenoepics/vitepress-carbon/pull/368): clean up unused and misplaced theme dependencies
+- [awesome-free-apps #440](https://github.com/Axorax/awesome-free-apps/pull/440): add DartPDF
+- [awesome-free-apps #439](https://github.com/Axorax/awesome-free-apps/pull/439): add BookmarkForge
+- [awesome-free-apps #438](https://github.com/Axorax/awesome-free-apps/pull/438): add GarageBand
+- [awesome-free-apps #437](https://github.com/Axorax/awesome-free-apps/pull/437): add Lap
+- [bq40z50 #102](https://github.com/OpenDevicePartnership/bq40z50/pull/102): clarify PartialDataFlashWrite committed-byte reporting
+- [bq40z50 #100](https://github.com/OpenDevicePartnership/bq40z50/pull/100): rename bit 25 of PF_ALERT/MAC_PF_ALERT from OPNC to OPNCELL
 - [claude-devtools #244](https://github.com/matt1398/claude-devtools/pull/244): preserve scroll position and bottom-docking across tab switches
 - [claude-devtools #243](https://github.com/matt1398/claude-devtools/pull/243): suppress notifications for historical tool-result errors
 - [connectonion #1936](https://github.com/openonion/connectonion/pull/1936): refuse unsupported edit, delete and react before requiring credentials
-- [LibreUML #131](https://github.com/LibreUML/LibreUML/pull/131): write edge-anchoring screenshots under `os.tmpdir()`
+- [rtk #4330](https://github.com/rtk-ai/rtk/pull/4330): pick a stable example command per discover bucket
+- [rtk #4329](https://github.com/rtk-ai/rtk/pull/4329): name the scan scope in the zero-session message
+- [debug #1060](https://github.com/debug-js/debug/pull/1060): cover space-separated DEBUG namespaces
 - [LibreUML #132](https://github.com/LibreUML/LibreUML/pull/132): clear `no-explicit-any` in diagram hook controller tests
+- [LibreUML #131](https://github.com/LibreUML/LibreUML/pull/131): write edge-anchoring screenshots under `os.tmpdir()`
 - [helix #16309](https://github.com/helix-editor/helix/pull/16309): use `main` and `rotating` selection terminology in docs
 - [less.js #4549](https://github.com/less/less.js/pull/4549): leave `min()`/`max()` intact when args contain CSS vars
+- [GlobalFX-Pro #28](https://github.com/tanmaytyagii/GlobalFX-Pro/pull/28): detect and surface incomplete timeframe windows
 - [snakemake #4324](https://github.com/snakemake/snakemake/pull/4324): correct conda environment storage path and hash-input docs
 
-<sub>Open pull requests as of November 9, 2026.</sub>
+<sub>Open pull requests as of December 9, 2026.</sub>
 
 </details>
 
