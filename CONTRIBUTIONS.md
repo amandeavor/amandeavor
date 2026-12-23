@@ -1,18 +1,26 @@
 # Open-source contribution record
 
-Verified November 9, 2026. This record covers merged pull requests authored by **amandeavor** into repositories outside the `amandeavor` account. Repository popularity is not attributed to individual contributions.
+Verified December 23, 2026. This record covers merged pull requests authored by **amandeavor** into repositories outside the `amandeavor` account. Repository popularity is not attributed to individual contributions.
 
 ## Maintenance involvement
 
-I help maintain [opencode-mem](https://github.com/tickernelz/opencode-mem) and [awesome-free-apps](https://github.com/Axorax/awesome-free-apps). Merged work includes vector-index tuning, provider parameter preservation, search feedback, Windows test reliability, link-audit tooling, and a test-recorder overwrite guard that landed in the ComfyUI frontend. The links below show the scope and review history of each change.
+I help maintain [opencode-mem](https://github.com/tickernelz/opencode-mem) and [awesome-free-apps](https://github.com/Axorax/awesome-free-apps). Merged work includes vector-index tuning, provider parameter preservation, search feedback, Windows test reliability, link-audit tooling, Keras 3 output tracing in tensorflow-onnx, and a test-recorder overwrite guard that landed in the ComfyUI frontend. The links below show the scope and review history of each change.
 
 ## Merged work
 
-**58 merged pull requests across 30 external repositories** (159 merged pull requests across all repositories). Open or closed-unmerged proposals are excluded.
+**66 merged pull requests across 34 external repositories** (171 merged pull requests across all repositories). Open or closed-unmerged proposals are excluded.
 
 | Repository | Pull request | Merged (UTC) |
 | --- | --- | --- |
-| Comfy-Org/ComfyUI_frontend | [fix(test-recorder): refuse overwriting existing specs by default](https://github.com/Comfy-Org/ComfyUI_frontend/pull/22918) | 2026-11-05 |
+| openonion/connectonion | [fix(inbox): refuse unsupported edit, delete, and react before requiring credentials](https://github.com/openonion/connectonion/pull/1936) | 2026-12-18 |
+| onnx/tensorflow-onnx | [fix: map Keras 3 model outputs to traced tensors](https://github.com/onnx/tensorflow-onnx/pull/2487) | 2026-12-15 |
+| msqd/harp | [docs(quick): refer to Transactions as navigation item rather than tab](https://github.com/msqd/harp/pull/1588) | 2026-12-08 |
+| voithos-labs/aragonite | [+ (lint) pin plugin guide opener priority table to OPENER_PRIORITIES](https://github.com/voithos-labs/aragonite/pull/792) | 2026-12-06 |
+| reticlehq/reticle | [docs: document driving with Playwright while Reticle is embedded](https://github.com/reticlehq/reticle/pull/1877) | 2026-11-25 |
+| reticlehq/reticle | [docs(actions): document scrolling by fraction with example](https://github.com/reticlehq/reticle/pull/1878) | 2026-11-21 |
+| rrd108/vue-mess-detector | [fix(no-prop-destructure): allow reactive props destructuring in Vue 3.5](https://github.com/rrd108/vue-mess-detector/pull/618) | 2026-11-16 |
+| sara-czasak/py-simple-wrap | [docs: add Type Hints Template to Contributor Hub](https://github.com/sara-czasak/py-simple-wrap/pull/634) | 2026-11-16 |
+| snowops-oss/snowopslabs | [docs(cli): document shell tab-completion in CLI reference and README](https://github.com/snowops-oss/snowopslabs/pull/149) | 2026-11-09 |
 | wavefnd/Wave | [fix(ci): validate command vector before indexing Cargo subcommands](https://github.com/wavefnd/Wave/pull/1051) | 2026-10-27 |
 | ankushT369/gossh | [docs: document browser terminal access via --web and /term](https://github.com/ankushT369/gossh/pull/58) | 2026-10-27 |
 | amd/gaia | [docs(email): add auth headers to stateful agent examples in SKILL.md](https://github.com/amd/gaia/pull/5760) | 2026-10-26 |
