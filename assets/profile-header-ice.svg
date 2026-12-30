@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
   <title id="title">Aman Awasthi — Amandeavor</title>
-  <desc id="description">Finance student and software builder. A warm monochrome wordmark with a geometric line sculpture.</desc>
+  <desc id="description">Finance student and software builder. A cool steel-blue monochrome wordmark with a geometric line sculpture.</desc>
   <style>
-    .ink { fill: #242321; }
-    .muted { fill: #70675f; }
+    .ink { fill: #142638; }
+    .muted { fill: #4A6680; }
   </style>
-  <rect width="1200" height="400" rx="12" fill="#faf7f3"/>
+  <rect width="1200" height="400" rx="12" fill="#E6F0F8"/>
   <text x="58" y="60" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">AMANDEAVOR</text>
   <text x="56" y="165" class="ink" font-family="Arial, Helvetica, sans-serif" font-size="79" font-weight="600" letter-spacing="-4">Aman Awasthi.</text>
   <text x="58" y="239" fill="#4080C0" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-style="italic" letter-spacing="-2">Ideas into software.</text>
@@ -19,7 +19,7 @@
     <ellipse rx="132" ry="42" stroke-width="1.6" opacity=".85"/>
     <circle cx="123" cy="15" r="3.5" fill="#4080C0" stroke="none"/>
   </g>
-  <path d="M58 310H1142" stroke="#ded7ce"/>
+  <path d="M58 310H1142" stroke="#C4D6E6"/>
   <text x="58" y="351" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="18">Finance student. Software builder.</text>
   <text x="1142" y="351" text-anchor="end" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="18">Based in India</text>
 </svg>
