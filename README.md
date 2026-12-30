@@ -56,11 +56,11 @@ Alongside my B.Com (Hons.) and CA Foundation preparation, I build **developer to
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**Aetheris OS**](https://github.com/amandeavor/Aetheris-OS) | Experimental, hardware-aware desktop system on Void Linux, with installation, setup and software-management tools. | `Rust` `C` `Svelte` `Tauri` `runit` |
-| [**Aman CLI**](https://github.com/amandeavor/Aman-CLI) | One place for your AI workflows: organize skills, prompts and MCP configs, with read-only diagnostics. | `TypeScript` `Node.js` |
 | [**Momentum**](https://github.com/amandeavor/Momentum) | Expo productivity app for tasks, habits, focus sessions and personal planning. | `TypeScript` `Expo` |
-| [**ObsidianKit**](https://github.com/amandeavor/ObsidianKit) | Privacy-first browser-native toolbox with 72 utilities for document, image, media, calculator and developer workflows. | `React` `TypeScript` `Vite` |
 | [**RipVault**](https://github.com/amandeavor/ripvault) | Open-source web interface for yt-dlp with a Swiss-editorial Astro frontend and zero-storage streamed FastAPI downloads. | `Astro` `TypeScript` `FastAPI` |
+| [**Stowbox**](https://github.com/amandeavor/stowbox) | Offline security auditor and redacted cross-agent handoff CLI for multi-agent repos (`v0.2.0`, formerly Aman CLI). | `TypeScript` `Node.js` |
 | [**Sweepr**](https://github.com/amandeavor/Sweepr) | Terminal file organizer with dry-run previews and undo manifests. | `Python` `Typer` `Rich` |
+| [**Uploadless**](https://github.com/amandeavor/uploadless) | Privacy-first browser-native toolbox with 72 utilities for document, image, media, calculator and developer workflows (formerly ObsidianKit). | `React` `TypeScript` `Vite` |
 
 <div align="right"><a href="https://amandeavor.pages.dev/projects/"><sub>View all work on my portfolio →</sub></a></div>
 
