@@ -47,16 +47,16 @@ Most days I'm either chasing balance sheets for **B.Com (Hons.) / CA Foundation*
     <td width="50%" valign="top">
       <a href="https://github.com/amandeavor/stowbox">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-stowbox-dark.svg" />
-          <img src="./assets/card-stowbox-light.svg" width="100%" alt="Stowbox v0.2.0 — Verify before you run. Redact before you switch." />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-stowbox-v2-dark.svg" />
+          <img src="./assets/card-stowbox-v2-light.svg" width="100%" alt="Stowbox v0.2.0 — Verify before you run. Redact before you switch." />
         </picture>
       </a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/amandeavor/Aetheris-OS">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aetheris-dark.svg" />
-          <img src="./assets/card-aetheris-light.svg" width="100%" alt="Aetheris OS — Hardware-aware Void Linux desktop system." />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aetheris-v2-dark.svg" />
+          <img src="./assets/card-aetheris-v2-light.svg" width="100%" alt="Aetheris OS — Hardware-aware Void Linux desktop system." />
         </picture>
       </a>
     </td>
@@ -84,8 +84,8 @@ Helping maintain [**opencode-mem**](https://github.com/tickernelz/opencode-mem) 
 
 <a href="./CONTRIBUTIONS.md">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-oss-dark.svg" />
-    <img src="./assets/card-oss-light.svg" width="100%" alt="66 merged PRs in external repos, 34 external repositories, 171 merged PRs overall" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-oss-v2-dark.svg" />
+    <img src="./assets/card-oss-v2-light.svg" width="100%" alt="66 merged PRs in external repos, 34 external repositories, 171 merged PRs overall" />
   </picture>
 </a>
 

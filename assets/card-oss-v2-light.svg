@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="66 merged PRs in external repos, 34 external repositories, 171 merged PRs overall">
+  <path d="M0 1H1200M0 127H1200" stroke="#CBD9E6" stroke-width="1"/>
+  <circle cx="400" cy="64" r="3" fill="#4080C0" opacity=".6"/>
+  <circle cx="800" cy="64" r="3" fill="#4080C0" opacity=".6"/>
+  <text x="200" y="66" text-anchor="middle" fill="#142638" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" letter-spacing="-2">66</text>
+  <text x="200" y="98" text-anchor="middle" fill="#4E6A85" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">MERGED PRS · EXTERNAL</text>
+  <text x="600" y="66" text-anchor="middle" fill="#356BA3" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" letter-spacing="-2">34</text>
+  <text x="600" y="98" text-anchor="middle" fill="#4E6A85" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">EXTERNAL REPOSITORIES</text>
+  <text x="1000" y="66" text-anchor="middle" fill="#142638" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" letter-spacing="-2">171</text>
+  <text x="1000" y="98" text-anchor="middle" fill="#4E6A85" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">MERGED PRS · OVERALL</text>
+</svg>

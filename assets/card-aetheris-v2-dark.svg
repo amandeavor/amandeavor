@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="216" viewBox="0 0 580 216" role="img" aria-label="Aetheris OS">
+  <rect width="580" height="216" rx="8" fill="#0D151F"/>
+  <text x="32" y="38" fill="#7D9BB8" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.5">02 · DESKTOP SYSTEM</text>
+  <text x="32" y="88" fill="#EDF3F8" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="600" letter-spacing="-1.6">Aetheris OS.</text>
+  <text x="33" y="118" fill="#6CA2D6" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" letter-spacing="-0.4">Hardware-aware Void Linux.</text>
+  <g transform="translate(468 92)" fill="none" stroke="#6CA2D6" stroke-width="1.15">
+    <path d="M0-46 50-22 0 2-50-22Z" opacity=".88"/>
+    <path d="M-50-2 0 22 50-2" opacity=".56"/>
+    <path d="M-50 18 0 42 50 18" opacity=".38"/>
+    <path d="M0-46V42" opacity=".28"/>
+    <circle cx="0" cy="-46" r="2.8" fill="#6CA2D6" stroke="none"/>
+  </g>
+  <path d="M32 162H548" stroke="#223447" stroke-width="1"/>
+  <text x="32" y="190" fill="#7D9BB8" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Void Linux · Custom installer &amp; setup</text>
+  <text x="548" y="190" text-anchor="end" fill="#6CA2D6" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Rust · Tauri · runit</text>
+</svg>
