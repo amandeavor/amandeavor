@@ -45,16 +45,20 @@ Most days I'm either chasing balance sheets for **B.Com (Hons.) / CA Foundation*
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amandeavor/stowbox">Stowbox</a> &nbsp;<code>v0.2.0</code></h3>
-      <p><b>Verify before you run. Redact before you switch.</b><br />Zero-init offline security auditor and redacted cross-agent handoff CLI for Claude Code, Codex, OpenCode, Cursor, and Antigravity.</p>
-      <p><sub><code>TypeScript</code> · <code>Node.js</code> · <code>0/15 leaks</code> · <code>2,010+ files tested</code></sub></p>
-      <p><a href="https://www.npmjs.com/package/stowbox">npm →</a> &nbsp;·&nbsp; <a href="https://github.com/amandeavor/stowbox">GitHub →</a></p>
+      <a href="https://github.com/amandeavor/stowbox">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-stowbox-dark.svg" />
+          <img src="./assets/card-stowbox-light.svg" width="100%" alt="Stowbox v0.2.0 — Verify before you run. Redact before you switch." />
+        </picture>
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amandeavor/Aetheris-OS">Aetheris OS</a> &nbsp;<code>Void Linux</code></h3>
-      <p><b>An experimental, hardware-aware desktop system.</b><br />Built on Void Linux with custom installation, setup, and software-management tooling powered by runit and Tauri.</p>
-      <p><sub><code>Rust</code> · <code>C</code> · <code>Svelte</code> · <code>Tauri</code> · <code>runit</code></sub></p>
-      <p><a href="https://github.com/amandeavor/Aetheris-OS">GitHub →</a></p>
+      <a href="https://github.com/amandeavor/Aetheris-OS">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aetheris-dark.svg" />
+          <img src="./assets/card-aetheris-light.svg" width="100%" alt="Aetheris OS — Hardware-aware Void Linux desktop system." />
+        </picture>
+      </a>
     </td>
   </tr>
 </table>
@@ -78,9 +82,12 @@ Helping maintain [**opencode-mem**](https://github.com/tickernelz/opencode-mem) 
 
 <div align="center">
 
-| **66** | **34** | **171** |
-| :---: | :---: | :---: |
-| merged PRs in external repos | external repositories | merged PRs overall |
+<a href="./CONTRIBUTIONS.md">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-oss-dark.svg" />
+    <img src="./assets/card-oss-light.svg" width="100%" alt="66 merged PRs in external repos, 34 external repositories, 171 merged PRs overall" />
+  </picture>
+</a>
 
 <sub>Verified Dec 23, 2026 &nbsp;·&nbsp; <a href="./CONTRIBUTIONS.md">Full contribution record →</a></sub>
 

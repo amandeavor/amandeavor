@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230" role="img" aria-label="Aetheris OS">
+  <rect width="580" height="230" rx="12" fill="#F0F5FA"/>
+  <rect x="1" y="1" width="578" height="228" rx="11" fill="none" stroke="#CBD9E6" stroke-width="1"/>
+  <rect x="28" y="26" width="106" height="22" rx="4" fill="#142638"/>
+  <text x="81" y="41" text-anchor="middle" fill="#F0F5FA" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">VOID LINUX</text>
+  <text x="552" y="41" text-anchor="end" fill="#4E6A85" font-family="monospace" font-size="11" letter-spacing="1">OS · DESKTOP</text>
+  <text x="28" y="88" fill="#142638" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-1">Aetheris OS</text>
+  <text x="28" y="114" fill="#356BA3" font-family="Georgia, serif" font-size="16" font-style="italic">Hardware-aware desktop system on runit.</text>
+  <!-- Mini layered window motif -->
+  <rect x="28" y="132" width="524" height="44" rx="6" fill="#E3EDF7" stroke="#CBD9E6"/>
+  <circle cx="48" cy="154" r="4" fill="#4080C0"/>
+  <circle cx="64" cy="154" r="4" fill="#7FA8D1"/>
+  <circle cx="80" cy="154" r="4" fill="#B6CEE6"/>
+  <text x="104" y="159" fill="#142638" font-family="monospace" font-size="13">aetheris-setup --profile desktop</text>
+  <text x="28" y="204" fill="#4E6A85" font-family="monospace" font-size="12">Rust · C · Svelte · Tauri · runit</text>
+  <text x="552" y="204" text-anchor="end" fill="#4080C0" font-family="Arial, sans-serif" font-size="13" font-weight="700">VIEW REPO →</text>
+</svg>
