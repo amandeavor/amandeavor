@@ -2,8 +2,8 @@
 
 <a href="https://amandeavor.pages.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg?v=2" />
-    <img src="./assets/profile-header.svg?v=2" width="100%" alt="Aman Awasthi - Amandeavor. Finance student and software builder." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark-blue.svg" />
+    <img src="./assets/profile-header-blue.svg" width="100%" alt="Aman Awasthi - Amandeavor. Finance student and software builder." />
   </picture>
 </a>
 
