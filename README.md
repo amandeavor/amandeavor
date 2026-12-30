@@ -7,19 +7,19 @@
   </picture>
 </a>
 
-<a href="https://github.com/amandeavor"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=8B5CF6&center=true&vCenter=true&width=560&lines=Finance+student+%C3%97+software+builder;Developer+tools%2C+CLIs+%26+Linux+systems;Reproduce+it.+Fix+it.+Leave+a+clear+trail." alt="Typing intro" /></a>
+<a href="https://github.com/amandeavor"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=4080C0&center=true&vCenter=true&width=560&lines=Finance+student+%C3%97+software+builder;Developer+tools%2C+CLIs+%26+Linux+systems;Reproduce+it.+Fix+it.+Leave+a+clear+trail." alt="Typing intro" /></a>
 
 <br />
 
-<a href="https://amandeavor.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-amandeavor.pages.dev-8B5CF6?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://amandeavor.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-amandeavor.pages.dev-4080C0?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/amandeavor"><img src="https://img.shields.io/badge/LinkedIn-amandeavor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:amandeavor@gmail.com"><img src="https://img.shields.io/badge/Email-amandeavor@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br /><br />
 
-<img src="https://img.shields.io/github/followers/amandeavor?style=flat-square&logo=github&label=followers&color=8B5CF6&labelColor=1f2430" alt="Followers" />
-<img src="https://img.shields.io/github/stars/amandeavor?style=flat-square&label=stars%20earned&color=8B5CF6&labelColor=1f2430" alt="Stars" />
-<img src="https://komarev.com/ghpvc/?username=amandeavor&style=flat-square&color=8B5CF6&label=profile+views" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/amandeavor?style=flat-square&logo=github&label=followers&color=4080C0&labelColor=1f2430" alt="Followers" />
+<img src="https://img.shields.io/github/stars/amandeavor?style=flat-square&label=stars%20earned&color=4080C0&labelColor=1f2430" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=amandeavor&style=flat-square&color=4080C0&label=profile+views" alt="Profile views" />
 
 </div>
 
@@ -158,6 +158,6 @@ I help maintain [**opencode-mem**](https://github.com/tickernelz/opencode-mem) a
 
 **Have something in mind?** [Tell me about it →](https://amandeavor.pages.dev/#contact)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=90&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=4080C0&height=90&section=footer" width="100%" alt="" />
 
 </div>

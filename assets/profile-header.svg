@@ -8,8 +8,8 @@
   <rect width="1200" height="400" rx="12" fill="#faf7f3"/>
   <text x="58" y="60" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">AMANDEAVOR</text>
   <text x="56" y="165" class="ink" font-family="Arial, Helvetica, sans-serif" font-size="79" font-weight="600" letter-spacing="-4">Aman Awasthi.</text>
-  <text x="58" y="239" fill="#80654b" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-style="italic" letter-spacing="-2">Ideas into software.</text>
-  <g transform="translate(986 192) rotate(-28)" fill="none" stroke="#80654b" stroke-width="1.15">
+  <text x="58" y="239" fill="#4080C0" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-style="italic" letter-spacing="-2">Ideas into software.</text>
+  <g transform="translate(986 192) rotate(-28)" fill="none" stroke="#4080C0" stroke-width="1.15">
     <circle r="104" opacity=".8"/>
     <ellipse rx="80" ry="104" opacity=".48"/>
     <ellipse rx="43" ry="104" opacity=".65"/>
@@ -17,7 +17,7 @@
     <ellipse rx="104" ry="30" opacity=".55"/>
     <path d="M-90-52C-68-23 68-23 90-52M-90 52C-68 81 68 81 90 52" opacity=".42"/>
     <ellipse rx="132" ry="42" stroke-width="1.6" opacity=".85"/>
-    <circle cx="123" cy="15" r="3.5" fill="#80654b" stroke="none"/>
+    <circle cx="123" cy="15" r="3.5" fill="#4080C0" stroke="none"/>
   </g>
   <path d="M58 310H1142" stroke="#ded7ce"/>
   <text x="58" y="351" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="18">Finance student. Software builder.</text>
