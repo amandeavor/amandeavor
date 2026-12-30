@@ -2,8 +2,8 @@
 
 <a href="https://amandeavor.pages.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark-ice.svg" />
-    <img src="./assets/profile-header-ice.svg" width="100%" alt="Aman Awasthi - Amandeavor. Finance student and software builder." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark-steel.svg" />
+    <img src="./assets/profile-header-steel.svg" width="100%" alt="Aman Awasthi - Amandeavor. Finance student and software builder." />
   </picture>
 </a>
 
@@ -11,15 +11,15 @@
 
 <br />
 
-<a href="https://amandeavor.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-amandeavor.pages.dev-4080C0?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/amandeavor"><img src="https://img.shields.io/badge/LinkedIn-amandeavor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:amandeavor@gmail.com"><img src="https://img.shields.io/badge/Email-amandeavor@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://amandeavor.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-amandeavor.pages.dev-4080C0?style=for-the-badge&labelColor=1B2A3A&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/amandeavor"><img src="https://img.shields.io/badge/LinkedIn-amandeavor-2F6FB0?style=for-the-badge&labelColor=1B2A3A&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:amandeavor@gmail.com"><img src="https://img.shields.io/badge/Email-amandeavor@gmail.com-4080C0?style=for-the-badge&labelColor=1B2A3A&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br /><br />
 
-<img src="https://img.shields.io/github/followers/amandeavor?style=flat-square&logo=github&label=followers&color=4080C0&labelColor=1f2430" alt="Followers" />
-<img src="https://img.shields.io/github/stars/amandeavor?style=flat-square&label=stars%20earned&color=4080C0&labelColor=1f2430" alt="Stars" />
-<img src="https://komarev.com/ghpvc/?username=amandeavor&style=flat-square&color=4080C0&label=profile+views" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/amandeavor?style=flat-square&logo=github&label=followers&color=4080C0&labelColor=1B2A3A" alt="Followers" />
+<img src="https://img.shields.io/github/stars/amandeavor?style=flat-square&label=stars%20earned&color=4080C0&labelColor=1B2A3A" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=amandeavor&style=flat-square&color=4080C0&labelColor=1B2A3A&label=profile+views" alt="Profile views" />
 
 </div>
 

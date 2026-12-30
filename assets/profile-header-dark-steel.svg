@@ -1,25 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
   <title id="title">Aman Awasthi — Amandeavor</title>
-  <desc id="description">Finance student and software builder. A cool steel-blue monochrome wordmark with a geometric line sculpture.</desc>
+  <desc id="description">Finance student and software builder. Midnight slate-blue wordmark with a crisp steel-blue geometric line sculpture.</desc>
   <style>
-    .ink { fill: #142638; }
-    .muted { fill: #4A6680; }
+    .ink { fill: #EDF3F8; }
+    .muted { fill: #91ABC2; }
   </style>
-  <rect width="1200" height="400" rx="12" fill="#E6F0F8"/>
+  <rect width="1200" height="400" rx="12" fill="#0D151F"/>
+  <rect x="1" y="1" width="1198" height="398" rx="11" fill="none" stroke="#1E3145" stroke-width="1"/>
   <text x="58" y="60" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">AMANDEAVOR</text>
   <text x="56" y="165" class="ink" font-family="Arial, Helvetica, sans-serif" font-size="79" font-weight="600" letter-spacing="-4">Aman Awasthi.</text>
-  <text x="58" y="239" fill="#4080C0" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-style="italic" letter-spacing="-2">Ideas into software.</text>
-  <g transform="translate(986 192) rotate(-28)" fill="none" stroke="#4080C0" stroke-width="1.15">
-    <circle r="104" opacity=".8"/>
+  <text x="58" y="239" fill="#6CA2D6" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-style="italic" letter-spacing="-2">Ideas into software.</text>
+  <g transform="translate(986 192) rotate(-28)" fill="none" stroke="#6CA2D6" stroke-width="1.2">
+    <circle r="104" opacity=".82"/>
     <ellipse rx="80" ry="104" opacity=".48"/>
     <ellipse rx="43" ry="104" opacity=".65"/>
     <path d="M0-104V104" opacity=".35"/>
     <ellipse rx="104" ry="30" opacity=".55"/>
     <path d="M-90-52C-68-23 68-23 90-52M-90 52C-68 81 68 81 90 52" opacity=".42"/>
-    <ellipse rx="132" ry="42" stroke-width="1.6" opacity=".85"/>
-    <circle cx="123" cy="15" r="3.5" fill="#4080C0" stroke="none"/>
+    <ellipse rx="132" ry="42" stroke-width="1.65" opacity=".88"/>
+    <circle cx="123" cy="15" r="3.6" fill="#6CA2D6" stroke="none"/>
   </g>
-  <path d="M58 310H1142" stroke="#C4D6E6"/>
+  <path d="M58 310H1142" stroke="#223447"/>
   <text x="58" y="351" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="18">Finance student. Software builder.</text>
   <text x="1142" y="351" text-anchor="end" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="18">Based in India</text>
 </svg>
