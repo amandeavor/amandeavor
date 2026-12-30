@@ -29,14 +29,7 @@
 
 I'm **Aman Awasthi** — a **Banking & Finance** student in India who builds **security CLIs, browser-native tools, and a Void Linux desktop**.
 
-Most days I'm either chasing balance sheets for **B.Com (Hons.) / CA Foundation** or shipping fixes where small details actually matter: dry-run previews, zero-leak redaction, and diffs someone else can review in two minutes.
-
-```text
-  ❯ focus       developer tools, local-first CLIs, Linux systems
-  ❯ right now   shipping Stowbox v0.2.0 & Aetheris OS
-  ❯ open source maintainer on opencode-mem & awesome-free-apps
-  ❯ mindset     reproduce the failure · keep the diff small · leave a trail
-```
+Most days I'm either working through **B.Com (Hons.) / CA Foundation** or shipping fixes where small details actually matter: dry-run previews, zero-leak redaction, and diffs someone else can review in two minutes.
 
 <br />
 
